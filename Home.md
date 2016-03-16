@@ -6,4 +6,4 @@ Vocabulary for data description:
 
 Dataset semantics:
 
-* [icl/project/cg/dataset/8mo](Child Cognition - 8 months)
+* [icl/project/cg/dataset/8mo](Child-Cognition-8-months)
