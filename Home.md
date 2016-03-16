@@ -2,4 +2,4 @@ Welcome to the icllib wiki! This wiki is targeted for researchers and developers
 
 Vocabulary for data description:
 
-* Names of projects and datasets
+* [Names of projects and datasets](Names-of-projects-and-datasets)
