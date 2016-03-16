@@ -1,4 +1,4 @@
-Welcome to the icllib wiki!
+Welcome to the icllib wiki! This wiki is targeted for researchers and developers at Infant Cognition Laboratory at University of Tampere.
 
 Vocabulary for data description:
 
