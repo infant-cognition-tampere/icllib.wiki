@@ -2,18 +2,18 @@ Here we have a comprehensive list of names of projects and datasets available fo
 
 The list is ordered alphabetically by the short names.
 
-* icl/project/trec1 - Tampere Cohort 1
-* icl/project/trec2 - Tampere Cohort 2
+* icl/project/trec1 - [Tampere Cohort 1](http://www.uta.fi/med/icl/research_projects/trec.html)
+* icl/project/trec2 - [Tampere Cohort 2](http://www.uta.fi/med/icl/research_projects/trec.html)
   * icl/project/trec2/dataset/5mo
   * icl/project/trec2/dataset/7mo
   * icl/project/trec2/dataset/24mo
   * icl/project/trec2/dataset/48mo
-* icl/project/neocry - Neonate Cry-Study
+* icl/project/neocry - [Neonate Cry-Study](http://www.uta.fi/med/icl/research_projects/neonate_cry.html)
   * icl/project/neocry/dataset/8mo
-* icl/project/cpt - Cape Town Cohort
+* icl/project/cpt - [Cape Town Cohort](http://www.uta.fi/med/icl/research_projects/cape_town.html)
   * icl/project/cpt/dataset/6mo
   * icl/project/cpt/dataset/18mo
-* icl/project/mitrack - MiTrack Malawi Cohort Study
+* icl/project/mitrack - [MiTrack Malawi Cohort Study](http://www.uta.fi/med/icl/research_projects/mitrack.html)
   * icl/project/mitrack/dataset/7mo
   * icl/project/mitrack/dataset/9mo
   * icl/project/mitrack/dataset/18mo
