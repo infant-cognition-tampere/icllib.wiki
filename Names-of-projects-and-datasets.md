@@ -10,6 +10,9 @@ The list is ordered alphabetically by the short names.
   * icl/project/cpt/dataset/6mo
   * icl/project/cpt/dataset/18mo
 * icl/project/drakenstein - Drakenstein Eyetracking Study
+* icl/project/gazelibfixtures
+  * icl/project/gazelibfixtures/dataset/fixation
+  * icl/project/gazelibfixtures/dataset/trials
 * icl/project/hki - Helsinki Cohort
   * icl/project/hki/dataset/7mo
 * icl/project/kinship - Tampere Kinship Study
